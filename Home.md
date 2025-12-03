@@ -1,1 +1,3 @@
-Welcome to the ticket wiki!
+- 멀티 모듈을 선택한 이유
+
+- 현재와 같은 멀티 모듈 구조를 선택한 이유
